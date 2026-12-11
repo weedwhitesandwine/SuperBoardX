@@ -1,8 +1,19 @@
 <p align="center"><img src="docs/hero.png" alt="SuperBoard on a Supernote Manta, with a Nomad showing a photo in front of it"></p>
 
-# SuperBoard
+# SuperBoardX
 
-A **dashboard and picture frame for the Supernote** Manta and Nomad. Open it and the tablet becomes a calm, e-ink wall board: the time, the weather, the week ahead, your calendars, the headlines, the markets and your team's next match. Or a slideshow of your own photos.
+## Which version do I need?
+
+| Your Supernote | Get this one |
+|---|---|
+| **Manta** (A5 X2) or **Nomad** (A6 X2) | **SuperBoard**: [download](https://github.com/weedwhitesandwine/SuperBoard/releases/latest) · [about](https://github.com/weedwhitesandwine/SuperBoard) |
+| **A5 X** or **A6 X** | **SuperBoardX**: [download](https://github.com/weedwhitesandwine/SuperBoardX/releases/latest) · [about](https://github.com/weedwhitesandwine/SuperBoardX) |
+
+They're the same app. SuperBoardX is built for the older tablets, which run Android 8.1; SuperBoard needs Android 10, so on an A5 X or A6 X it won't install ("Requires newer sdk version #29").
+
+SuperBoardX is [SuperBoard](https://github.com/weedwhitesandwine/SuperBoard) for the A5 X and A6 X; the rest of this page just calls it SuperBoard, and its pictures come from the Manta and Nomad.
+
+A **dashboard and picture frame for the Supernote** A5 X and A6 X. Open it and the tablet becomes a calm, e-ink wall board: the time, the weather, the week ahead, your calendars, the headlines, the markets and your team's next match. Or a slideshow of your own photos.
 
 It is an ordinary app you open and close. While it's open it keeps the tablet awake ([see below](#sleep-power-off-and-battery)). It doesn't run in the background, doesn't start by itself and doesn't change anything else on the tablet: close it and your Supernote is exactly as before. Uninstall it and it's gone.
 
@@ -12,7 +23,7 @@ Everything comes straight over the tablet's own Wi-Fi, from free public sources 
 
 <p align="center"><img src="docs/thumb-today.png" width="32%" alt="Today page"> <img src="docs/thumb-briefing.png" width="32%" alt="Briefing page"> <img src="docs/thumb-pictures.png" width="32%" alt="Pictures page"></p>
 
-**[Download the latest SuperBoard.apk](../../releases/latest)**, then follow [Install](#install) below.
+**[Download the latest SuperBoardX.apk](../../releases/latest)**, then follow [Install](#install) below.
 
 ## The pages
 
@@ -50,11 +61,11 @@ SuperBoard is an Android app, not a Supernote plugin, so it isn't on InkHub. You
 
 **2. Download the app**
 
-Get `SuperBoard.apk` from the [latest release](../../releases/latest). Put it in the same folder as adb (Windows, or Google's Mac download), or anywhere you like if adb was installed with a package manager.
+Get `SuperBoardX.apk` from the [latest release](../../releases/latest). Put it in the same folder as adb (Windows, or Google's Mac download), or anywhere you like if adb was installed with a package manager.
 
 **3. Let the tablet accept it**
 
-On the Supernote: **Settings → Security & Privacy → Sideloading**, switch it on. Plug the tablet into the computer with its USB cable. If the tablet asks whether to allow USB debugging from this computer, tap **Allow**.
+On the Supernote: **Settings → Security & Privacy → Sideloading**, switch it on (the switch is there from firmware 2.15.29, so update first if you don't see it). Plug the tablet into the computer with its USB cable. If the tablet asks whether to allow USB debugging from this computer, tap **Allow**.
 
 **4. Install**
 
@@ -67,18 +78,18 @@ adb devices
 You should see one line with your tablet's serial number and the word `device`. (If it says `unauthorized`, look at the tablet and tap Allow.) Then:
 
 ```
-adb install SuperBoard.apk
+adb install SuperBoardX.apk
 ```
 
 It answers **Success**. You can unplug the tablet.
 
 **5. First start**
 
-SuperBoard is now with your other apps on the Supernote. Open it, allow it to read your files (that's only for the photos), then tap the screen, choose **Settings** and search for your city.
+SuperBoardX is now with your other apps on the Supernote. Open it, allow it to read your files (that's only for the photos), then tap the screen, choose **Settings** and search for your city.
 
-**Updating** to a newer version: download the new `SuperBoard.apk` and run `adb install -r SuperBoard.apk`. Your settings are kept.
+**Updating** to a newer version: download the new `SuperBoardX.apk` and run `adb install -r SuperBoardX.apk`. Your settings are kept.
 
-**Removing it**: uninstall it from the tablet's app list, or run `adb uninstall io.github.weedwhitesandwine.superboard`.
+**Removing it**: uninstall it from the tablet's app list, or run `adb uninstall io.github.weedwhitesandwine.superboardx`.
 
 ## Your photos
 
@@ -175,7 +186,7 @@ The market and sports data are unofficial: if Yahoo or ESPN change them, those p
 
 ## Tested on
 
-A Supernote Manta (A5 X2) and Nomad (A6 X2), Chauvet 3.31.45. The layouts are made for their screens (2560 × 1920 and 1872 × 1404), either way up. Other Android 10+ tablets will run it, laid out for whichever of the two sizes is closer.
+An emulated tablet with the A5 X and A6 X's version of Android (8.1) and screen size (1872 × 1404), either way up. It hasn't been tried on a real A5 X or A6 X yet, as I don't have one, so if something doesn't work on yours, please [open an issue](https://github.com/weedwhitesandwine/SuperBoardX/issues).
 
 ## Licence
 
